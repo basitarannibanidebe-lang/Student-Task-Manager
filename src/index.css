@@ -1,0 +1,158 @@
+:root {
+  font-family: Arial, sans-serif;
+  color: #242424;
+  background: #f3f5f8;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  padding: 48px 16px;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app {
+  width: min(100%, 560px);
+  margin: 0 auto;
+  padding: 28px;
+  border: 1px solid #e1e5eb;
+  border-radius: 10px;
+  background: #fff;
+  box-shadow: 0 4px 16px #202a3a0d;
+}
+
+.app-header {
+  margin-bottom: 24px;
+}
+
+.app-header h1 {
+  margin: 0 0 8px;
+  font-size: 26px;
+}
+
+.app-header p {
+  margin: 0;
+  color: #626b78;
+}
+
+.task-form {
+  display: flex;
+  gap: 8px;
+}
+
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid #cbd1da;
+  border-radius: 5px;
+}
+
+.task-form input:focus,
+.task-item input:focus-visible,
+button:focus-visible {
+  outline: 2px solid #376fd0;
+  outline-offset: 2px;
+}
+
+.task-form button {
+  padding: 10px 14px;
+  border: 0;
+  border-radius: 5px;
+  background: #315fb5;
+  color: #fff;
+  cursor: pointer;
+}
+
+.task-form button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+.task-list {
+  display: grid;
+  gap: 8px;
+  margin: 20px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px;
+  border: 1px solid #e1e5eb;
+  border-radius: 5px;
+}
+
+.task-item label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.task-item input {
+  flex: 0 0 auto;
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: #315fb5;
+}
+
+.task-item.completed span {
+  color: #777f8b;
+  text-decoration: line-through;
+}
+
+.delete-button {
+  flex: 0 0 auto;
+  padding: 6px 9px;
+  border: 1px solid #d5d9e0;
+  border-radius: 4px;
+  background: #fff;
+  color: #4e5662;
+  cursor: pointer;
+}
+
+.delete-button:hover {
+  background: #f3f5f8;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 24px 12px;
+  }
+
+  .app {
+    padding: 20px 16px;
+  }
+
+  .app-header h1 {
+    font-size: 22px;
+  }
+}
